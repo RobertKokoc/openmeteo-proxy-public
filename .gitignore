@@ -1,0 +1,11 @@
+# A360 OpenMeteo Public Release – Safe Exclusions
+*.log
+*.json
+*.cmd
+commit.log
+A360Watch.cmd
+private/
+privatecommand.ps1
+warszawa_new.json
+*.bak
+/.git/
